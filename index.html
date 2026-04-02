@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto Lider Białoskórski Gulcz - Bezpośredni Importer Opon i Felg | Hurt i Detal</title>
+    <meta name="description" content="Auto Lider Białoskórski - bezpośredni importer opon i felg w Gulczu. Najlepsze ceny, duży wybór, cotygodniowe dostawy. Hurt i detal. Zadzwoń teraz!">
+    <meta name="keywords" content="opony Gulcz, felgi Gulcz, importer opon Wielkopolskie, hurt opon Wielkopolskie, opony używane, opony nowe, felgi samochodowe Gulcz">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'orbitron': ['Orbitron', 'sans-serif'],
+                        'inter': ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'automotive': {
+                            900: '#0a0a0a',
+                            800: '#1a1a1a',
+                            700: '#2a2a2a',
+                            600: '#3d3d3d',
+                            500: '#525252',
+                            400: '#737373',
+                            300: '#a3a3a3',
+                            200: '#d4d4d8',
+                            100: '#f4f4f5',
+                        },
+                        'steel': {
+                            900: '#1e293b',
+                            800: '#334155',
+                            700: '#475569',
+                            600: '#64748b',
+                            500: '#94a3b8',
+                            400: '#cbd5e1',
+                            300: '#e2e8f0',
+                            200: '#f1f5f9',
+                            100: '#f8fafc',
+                        },
+                        'race': {
+                            'red': '#dc2626',
+                            'orange': '#ea580c',
+                            'yellow': '#facc15'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        .racing-grid {
+            background-image: 
+                linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px),
+                linear-gradient(180deg, rgba(255,255,255,0.1) 1px, transparent 1px);
+            background-size: 50px 50px;
+        }
+        
+        .tire-track {
+            background: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 10px,
+                rgba(255,255,255,0.1) 10px,
+                rgba(255,255,255,0.1) 20px
+            );
+        }
+        
+        .speed-line {
+            background: linear-gradient(90deg, transparent 0%, rgba(234, 88, 12, 0.3) 50%, transparent 100%);
+            height: 2px;
+            animation: speed-line 2s infinite linear;
+        }
+        
+        @keyframes speed-line {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(100%); }
+        }
+        
+        .tire-spin {
+            animation: tire-spin 20s infinite linear;
+        }
+        
+        @keyframes tire-spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        
+        .hover-lift {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.3);
+        }
+        
+        .glass-card {
+            background: rgba(42, 42, 42, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        
+        .neon-glow {
+            box-shadow: 0 0 20px rgba(234, 88, 12, 0.3);
+            animation: neon-pulse 2s infinite ease-in-out;
+        }
+        
+        @keyframes neon-pulse {
+            0%, 100% { box-shadow: 0 0 20px rgba(234, 88, 12, 0.3); }
+            50% { box-shadow: 0 0 40px rgba(234, 88, 12, 0.6); }
+        }
+        
+        .sticky-call {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            animation: pulse-red 2s infinite;
+        }
+        
+        @keyframes pulse-red {
+            0%, 100% { 
+                box-shadow: 0 0 20px rgba(220, 38, 38, 0.5);
+                transform: scale(1);
+            }
+            50% { 
+                box-shadow: 0 0 30px rgba(220, 38, 38, 0.8);
+                transform: scale(1.05);
+            }
+        }
+        
+        .header-gradient {
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #2a2a2a 100%);
+        }
+    </style>
+</head>
+
+<body class="bg-automotive-900 text-white font-inter">
+    
+    <!-- Top Bar -->
+    <div class="bg-race-red text-white py-2 text-center">
+        <div class="container mx-auto px-4">
+            <p class="font-bold text-sm">
+                <i class="fas fa-truck-fast mr-2"></i>
+                NOWE DOSTAWY CO TYDZIEŃ | BEZPOŚREDNI IMPORTER | NAJLEPSZE CENY
+            </p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="header-gradient sticky top-0 z-50 border-b border-steel-700">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <div class="flex items-center">
+                    <div class="text-4xl mr-4 tire-spin">🏁</div>
+                    <div>
+                        <h1 class="font-orbitron text-2xl md:text-3xl font-bold text-race-orange">
+                            AUTO LIDER BIAŁOSKÓRSKI
+                        </h1>
+                        <p class="text-sm text-steel-400">Gulcz • Bezpośredni importer</p>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#oferta" class="hover:text-race-orange transition-colors font-medium">Oferta</a>
+                    <a href="#hurt" class="hover:text-race-orange transition-colors font-medium">Hurt B2B</a>
+                    <a href="#kontakt" class="hover:text-race-orange transition-colors font-medium">Kontakt</a>
+                    <a href="tel:+48123456789" class="bg-race-red hover:bg-red-700 px-6 py-3 rounded font-bold transition-all neon-glow">
+                        <i class="fas fa-phone mr-2"></i>ZADZWOŃ
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative py-20 overflow-hidden racing-grid">
+        <div class="absolute inset-0 bg-gradient-to-r from-automotive-900 via-automotive-800 to-automotive-900 opacity-90"></div>
+        <div class="speed-line absolute top-1/2 w-full"></div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="inline-flex items-center bg-race-orange text-black px-4 py-2 rounded-full text-sm font-bold mb-6">
+                        <i class="fas fa-medal mr-2"></i>
+                        BEZPOŚREDNI IMPORTER
+                    </div>
+                    
+                    <h1 class="font-orbitron text-4xl md:text-6xl font-black mb-6 leading-tight">
+                        AUTO LIDER <span class="text-race-orange">BIAŁOSKÓRSKI</span>
+                    </h1>
+                    
+                    <h2 class="text-2xl md:text-3xl text-steel-300 mb-4 font-bold">
+                        Twój dostawca opon i felg
+                    </h2>
+                    
+                    <p class="text-xl text-steel-400 mb-8 font-medium">
+                        Bezpośredni importer • Najlepsze ceny • Stałe dostawy
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4 mb-8">
+                        <a href="tel:+48123456789" class="bg-race-red hover:bg-red-700 px-8 py-4 rounded font-bold text-lg transition-all inline-flex items-center justify-center neon-glow">
+                            <i class="fas fa-phone mr-3"></i>ZADZWOŃ TERAZ
+                        </a>
+                        <a href="#oferta" class="border-2 border-race-orange text-race-orange hover:bg-race-orange hover:text-black px-8 py-4 rounded font-bold text-lg transition-all inline-flex items-center justify-center">
+                            <i class="fas fa-tire mr-3"></i>SPRAWDŹ OFERTĘ
+                        </a>
+                    </div>
+                    
+                    <div class="glass-card p-6 rounded-xl">
+                        <div class="grid grid-cols-3 gap-4 text-center">
+                            <div>
+                                <div class="text-race-orange font-bold text-lg">🔄</div>
+                                <div class="text-sm text-steel-400">Dostawy co tydzień</div>
+                            </div>
+                            <div>
+                                <div class="text-race-orange font-bold text-lg">🏪</div>
+                                <div class="text-sm text-steel-400">Hurt i detal</div>
+                            </div>
+                            <div>
+                                <div class="text-race-orange font-bold text-lg">📍</div>
+                                <div class="text-sm text-steel-400">Gulcz, Wielkopolskie</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+ <div class="relative">
+    <div class="glass-card rounded-2xl overflow-hidden hover-lift relative">
+        
+        <!-- zdjęcie -->
+        <img src="https://i.imgur.com/q2VK04l.jpeg" 
+             class="w-full h-full object-cover opacity-60"
+             alt="Auto Lider magazyn opon">
+
+        <!-- overlay żeby tekst był czytelny -->
+        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-transparent"></div>
+
+        <!-- tekst -->
+        <div class="absolute bottom-0 p-8">
+            <h3 class="font-orbitron text-2xl font-bold text-race-orange mb-4">
+                MAGAZYN PEŁEN MOŻLIWOŚCI
+            </h3>
+            
+            <div class="space-y-2 text-sm">
+                <div class="flex items-center">
+                    <i class="fas fa-check-circle text-race-orange mr-2"></i>
+                    <span>Opony używane • demo • nowe</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-check-circle text-race-orange mr-2"></i>
+                    <span>Felgi i komplety kół</span>
+                </div>
+                <div class="flex items-center">
+                    <i class="fas fa-check-circle text-race-orange mr-2"></i>
+                    <span>Osobowe • SUV • dostawcze</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+                            <h3 class="font-orbitron text-2xl font-bold text-race-orange mb-4">
+                                MAGAZYN PEŁEN MOŻLIWOŚCI
+                            </h3>
+                        </div>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-race-orange mr-3"></i>
+                                <span>Opony używane • demo • nowe</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-race-orange mr-3"></i>
+                                <span>Felgi stalowe i aluminiowe</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-race-orange mr-3"></i>
+                                <span>Komplety kół</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-check-circle text-race-orange mr-3"></i>
+                                <span>Osobowe • SUV • dostawcze</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer Section -->
+    <section id="oferta" class="py-20 bg-automotive-800">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-orbitron text-4xl md:text-5xl font-bold mb-4">
+                    NASZA <span class="text-race-orange">OFERTA</span>
+                </h2>
+                <p class="text-xl text-steel-400">Duży wybór, stała dostępność, konkurencyjne ceny</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 mb-16">
+                <!-- Opony używane -->
+                <div class="glass-card p-8 rounded-2xl hover-lift">
+                    <div class="text-center mb-6">
+                        <img src="https://i.imgur.com/HyHXStv.jpeg" class="w-full h-40 object-cover rounded-lg mb-4">
+                        <h3 class="font-orbitron text-2xl font-bold text-race-orange mb-2">
+                            OPONY UŻYWANE
+                        </h3>
+                        <div class="text-steel-400">Sprawdzona jakość</div>
+                    </div>
+                    
+                    <ul class="space-y-3 text-steel-300 mb-8">
+                        <li><i class="fas fa-tire text-race-orange mr-3"></i>Auta osobowe</li>
+                        <li><i class="fas fa-tire text-race-orange mr-3"></i>SUV i 4x4</li>
+                        <li><i class="fas fa-tire text-race-orange mr-3"></i>Busy dostawcze</li>
+                        <li><i class="fas fa-tire text-race-orange mr-3"></i>Wszystkie rozmiary</li>
+                    </ul>
+                    
+                    <a href="tel:+48123456789" class="bg-race-red hover:bg-red-700 px-6 py-3 rounded font-bold transition-all w-full inline-block text-center">
+                        ZAPYTAJ O DOSTĘPNOŚĆ
+                    </a>
+                </div>
+                
+                <!-- Opony demo -->
+                <div class="glass-card p-8 rounded-2xl hover-lift border-2 border-race-orange relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-race-orange text-black px-4 py-2 rounded-full text-sm font-bold">
+                            HIT CENOWY
+                        </span>
+                    </div>
+                    
+                    <div class="text-center mb-6">
+                       <img src="https://i.imgur.com/54Bi6zL.jpeg" class="w-full h-40 object-cover rounded-lg mb-4">
+                        <h3 class="font-orbitron text-2xl font-bold text-race-orange mb-2">
+                            OPONY DEMO
+                        </h3>
+                        <div class="text-steel-400">Jak nowe, lepsza cena</div>
+                    </div>
+                    
+                    <ul class="space-y-3 text-steel-300 mb-8">
+                        <li><i class="fas fa-tire text-race-orange mr-3"></i>Jazdy testowe</li>
+                        <li><i class="fas fa-tire text-race-orange mr-3"></i>Pokazy targowe</li>
+                        <li><i class="fas fa-tire text-race-orange mr-3"></i>Minimalne użycie</li>
+                        <li><i class="fas fa-tire text-race-orange mr-3"></i>Gwarancja jakości</li>
+                    </ul>
+                    
+                    <a href="tel:+48123456789" class="bg-race-orange hover:bg-orange-600 text-black px-6 py-3 rounded font-bold transition-all w-full inline-block text-center">
+                        SPRAWDŹ OFERTĘ DEMO
+                    </a>
+                </div>
+                
+                <!-- Opony nowe -->
+                <div class="glass-card p-8 rounded-2xl hover-lift">
+                    <div class="text-center mb-6">
+                        <img src="https://i.imgur.com/xo8ZJZd.jpeg" class="w-full h-40 object-cover rounded-lg mb-4">
+                        <h3 class="font-orbitron text-2xl font-bold text-race-orange mb-2">
+                            OPONY NOWE
+                        </h3>
+                        <div class="text-steel-400">Prosto od producenta</div>
+                    </div>
+                    
+                    <ul class="space-y-3 text-steel-300 mb-8">
+                        <li><i class="fas fa-tire text-race-orange mr-3"></i>Letnie i zimowe</li>
+                        <li><i class="fas fa-tire text-race-orange mr-3"></i>Premium i budget</li>
+                        <li><i class="fas fa-tire text-race-orange mr-3"></i>Pełna gwarancja</li>
+                        <li><i class="fas fa-tire text-race-orange mr-3"></i>Najnowsze modele</li>
+                    </ul>
+                    
+                    <a href="tel:+48123456789" class="bg-race-red hover:bg-red-700 px-6 py-3 rounded font-bold transition-all w-full inline-block text-center">
+                        ZAPYTAJ O CENĘ
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section class="py-20 bg-automotive-900 tire-track">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-orbitron text-4xl md:text-5xl font-bold mb-4">
+                    DLACZEGO <span class="text-race-orange">AUTO LIDER</span>?
+                </h2>
+                <p class="text-xl text-steel-400">Sprawdź, co nas wyróżnia na rynku</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-xl text-center hover-lift">
+                    <i class="fas fa-warehouse text-race-orange text-5xl mb-4"></i>
+                    <h3 class="font-bold text-xl text-race-orange mb-4">BEZPOŚREDNI IMPORTER</h3>
+                    <p class="text-steel-300">Brak pośredników = najniższe ceny. Importujemy bezpośrednio od producentów.</p>
+                </div>
+                
+                <div class="glass-card p-8 rounded-xl text-center hover-lift">
+                    <i class="fas fa-truck text-race-orange text-5xl mb-4"></i>
+                    <h3 class="font-bold text-xl text-race-orange mb-4">COTYGODNIOWE DOSTAWY</h3>
+                    <p class="text-steel-300">Stała rotacja towaru. Zawsze świeże dostawy, duży wybór modeli i rozmiarów.</p>
+                </div>
+                
+                <div class="glass-card p-8 rounded-xl text-center hover-lift">
+                    <i class="fas fa-boxes-stacked text-race-orange text-5xl mb-4"></i>
+                    <h3 class="font-bold text-xl text-race-orange mb-4">DUŻA DOSTĘPNOŚĆ</h3>
+                    <p class="text-steel-300">Magazyn pełen możliwości. Od pojedynczych opon po duże partie hurtowe.</p>
+                </div>
+                
+                <div class="glass-card p-8 rounded-xl text-center hover-lift">
+                    <i class="fas fa-percent text-race-orange text-5xl mb-4"></i>
+                    <h3 class="font-bold text-xl text-race-orange mb-4">ZAKUP HURTOWY</h3>
+                    <p class="text-steel-300">Specjalne ceny dla warsztatów, handlarzy i firm. Rabaty przy większych ilościach.</p>
+                </div>
+                
+                <div class="glass-card p-8 rounded-xl text-center hover-lift">
+                    <i class="fas fa-cart-shopping text-race-orange text-5xl mb-4"></i>
+                    <h3 class="font-bold text-xl text-race-orange mb-4">POJEDYNCZE KOMPLETY</h3>
+                    <p class="text-steel-300">Nie musisz kupować dużych ilości. Obsługujemy też klientów detalicznych.</p>
+                </div>
+                
+                <div class="glass-card p-8 rounded-xl text-center hover-lift">
+                    <i class="fas fa-bolt text-race-orange text-5xl mb-4"></i>
+                    <h3 class="font-bold text-xl text-race-orange mb-4">SZYBKA OBSŁUGA</h3>
+                    <p class="text-steel-300">Sprawna komunikacja, szybka realizacja zamówień. Bez zbędnej biurokracji.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- B2B Section -->
+    <section id="hurt" class="py-20 bg-automotive-800">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="font-orbitron text-4xl md:text-5xl font-bold mb-6">
+                        STAŁE DOSTAWY <span class="text-race-orange">DLA BIZNESU</span>
+                    </h2>
+                    <p class="text-xl text-steel-300 mb-8">
+                        Współpracujemy z warsztatami, handlarzami, komisami i firmami transportowymi 
+                        w całej Wielkopolsce. Gwarantujemy konkurencyjne ceny hurtowe i terminowość dostaw.
+                    </p>
+                    
+                    <div class="grid grid-cols-2 gap-6 mb-8">
+                        <div class="text-center p-4 glass-card rounded-xl">
+                            <div class="text-3xl mb-2">🔧</div>
+                            <h4 class="font-bold text-race-orange">WARSZTATY</h4>
+                        </div>
+                        <div class="text-center p-4 glass-card rounded-xl">
+                            <div class="text-3xl mb-2">🏪</div>
+                            <h4 class="font-bold text-race-orange">HANDLARZE</h4>
+                        </div>
+                        <div class="text-center p-4 glass-card rounded-xl">
+                            <div class="text-3xl mb-2">🚗</div>
+                            <h4 class="font-bold text-race-orange">KOMISY</h4>
+                        </div>
+                        <div class="text-center p-4 glass-card rounded-xl">
+                            <div class="text-3xl mb-2">🚛</div>
+                            <h4 class="font-bold text-race-orange">TRANSPORT</h4>
+                        </div>
+                    </div>
+                    
+                    <a href="tel:+48123456789" class="bg-race-orange hover:bg-orange-600 text-black px-8 py-4 rounded font-bold text-xl transition-all inline-block">
+                        <i class="fas fa-handshake mr-3"></i>ROZPOCZNIJ WSPÓŁPRACĘ
+                    </a>
+                </div>
+                
+                <div class="glass-card p-8 rounded-2xl">
+                    <h3 class="font-orbitron text-2xl font-bold mb-6 text-race-orange text-center">
+                        KORZYŚCI DLA B2B:
+                    </h3>
+                    <ul class="space-y-4 text-steel-300">
+                        <li class="flex items-start">
+                            <i class="fas fa-percent text-race-orange mr-3 mt-1"></i>
+                            <span><strong>Rabaty hurtowe</strong> - im więcej kupujesz, tym lepsze ceny</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-calendar text-race-orange mr-3 mt-1"></i>
+                            <span><strong>Regularne dostawy</strong> - ustalamy harmonogram pod Twoje potrzeby</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-warehouse text-race-orange mr-3 mt-1"></i>
+                            <span><strong>Duża dostępność</strong> - zawsze mamy w magazynie to, czego potrzebujesz</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-phone text-race-orange mr-3 mt-1"></i>
+                            <span><strong>Bezpośredni kontakt</strong> - jeden telefon i wszystko załatwione</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-medal text-race-orange mr-3 mt-1"></i>
+                            <span><strong>Najlepsza jakość</strong> - sprawdzony towar, pełna dokumentacja</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Local SEO Section -->
+    <section class="py-20 bg-automotive-900 racing-grid">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-orbitron text-4xl md:text-5xl font-bold mb-4">
+                    OBSŁUGUJEMY <span class="text-race-orange">WIELKOPOLSKĘ</span>
+                </h2>
+                <p class="text-xl text-steel-400">Szybka dostawa opon i felg na terenie całego województwa</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                <div class="glass-card p-6 rounded-xl text-center hover-lift">
+                    <div class="text-3xl mb-3">📍</div>
+                    <h4 class="font-bold text-race-orange mb-2">GULCZ - SIEDZIBA</h4>
+                    <p class="text-steel-400 text-sm">Magazyn główny i punkt odbioru</p>
+                </div>
+                
+                <div class="glass-card p-6 rounded-xl text-center hover-lift">
+                    <div class="text-3xl mb-3">🚚</div>
+                    <h4 class="font-bold text-race-orange mb-2">DOSTAWA</h4>
+                    <p class="text-steel-400 text-sm">Cała Wielkopolska i okolice</p>
+                </div>
+                
+                <div class="glass-card p-6 rounded-xl text-center hover-lift">
+                    <div class="text-3xl mb-3">⏰</div>
+                    <h4 class="font-bold text-race-orange mb-2">SZYBKO</h4>
+                    <p class="text-steel-400 text-sm">Realizacja w 24-48h</p>
+                </div>
+                
+                <div class="glass-card p-6 rounded-xl text-center hover-lift">
+                    <div class="text-3xl mb-3">🏆</div>
+                    <h4 class="font-bold text-race-orange mb-2">NIEZAWODNIE</h4>
+                    <p class="text-steel-400 text-sm">Stałe dostawy co tydzień</p>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <div class="glass-card p-8 rounded-2xl inline-block">
+                    <h3 class="font-orbitron text-2xl font-bold text-race-orange mb-4">
+                        NAJLEPSZY IMPORTER OPON W WIELKOPOLSCE
+                    </h3>
+                    <p class="text-steel-300 mb-6 max-w-2xl">
+                        Auto Lider Białoskórski to synonim jakości i konkurencyjnych cen w branży oponiarskiej. 
+                        Obsługujemy klientów z Poznania, Konina, Piły, Kalisza i całej Wielkopolski.
+                    </p>
+                    <a href="tel:+48123456789" class="bg-race-red hover:bg-red-700 px-8 py-4 rounded font-bold transition-all">
+                        <i class="fas fa-phone mr-2"></i>ZADZWOŃ TERAZ
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Availability Section -->
+    <section class="py-20 bg-automotive-800">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="font-orbitron text-4xl md:text-5xl font-bold mb-4">
+    STAŁA <span class="text-race-orange">DOSTĘPNOŚĆ</span>
+</h2>
+<p class="text-xl text-steel-400">Towar rotuje cały czas – zawsze coś nowego</p>
+
+<div class="grid md:grid-cols-3 gap-8 mt-12">
+    
+    <div class="glass-card p-8 rounded-xl text-center">
+        <i class="fas fa-sync text-race-orange text-4xl mb-4"></i>
+        <h3 class="font-bold text-lg mb-2">NOWE DOSTAWY</h3>
+        <p class="text-steel-400">Co tydzień świeży towar na magazynie</p>
+    </div>
+
+    <div class="glass-card p-8 rounded-xl text-center">
+        <i class="fas fa-layer-group text-race-orange text-4xl mb-4"></i>
+        <h3 class="font-bold text-lg mb-2">DUŻY WYBÓR</h3>
+        <p class="text-steel-400">Setki modeli i rozmiarów</p>
+    </div>
+
+    <div class="glass-card p-8 rounded-xl text-center">
+        <i class="fas fa-fire text-race-orange text-4xl mb-4"></i>
+        <h3 class="font-bold text-lg mb-2">SZYBKA ROTACJA</h3>
+        <p class="text-steel-400">Najlepsze okazje znikają szybko</p>
+    </div>
+
+</div>
+</div>
+</section>
+
+<!-- KONTAKT -->
+<section id="kontakt" class="py-20 bg-automotive-900">
+    <div class="container mx-auto px-4 text-center">
+
+        <h2 class="font-orbitron text-4xl font-bold mb-6">
+            KONTAKT
+        </h2>
+
+        <p class="text-steel-400 mb-6 text-lg">
+            Zadzwoń i sprawdź dostępność opon
+        </p>
+
+        <a href="tel:+48123456789" class="bg-race-red hover:bg-red-700 px-10 py-5 rounded text-xl font-bold inline-block neon-glow">
+            <i class="fas fa-phone mr-3"></i>ZADZWOŃ TERAZ
+        </a>
+
+        <p class="text-steel-500 mt-6">
+            Gulcz • woj. Wielkopolskie
+        </p>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-automotive-800 border-t border-steel-700 py-10">
+    <div class="container mx-auto px-4">
+
+        <div class="grid md:grid-cols-3 gap-8 mb-8">
+
+            <div>
+                <h3 class="font-orbitron text-xl font-bold text-race-orange mb-4">
+                    AUTO LIDER BIAŁOSKÓRSKI
+                </h3>
+                <p class="text-steel-400">
+                    Bezpośredni importer opon i felg. Najlepsze ceny i duża dostępność.
+                </p>
+            </div>
+
+            <div>
+                <h4 class="font-bold mb-4">NAWIGACJA</h4>
+                <ul class="space-y-2 text-steel-400">
+                    <li><a href="#oferta" class="hover:text-race-orange">Oferta</a></li>
+                    <li><a href="#hurt" class="hover:text-race-orange">Hurt</a></li>
+                    <li><a href="#kontakt" class="hover:text-race-orange">Kontakt</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="font-bold mb-4">OBSZAR</h4>
+                <p class="text-steel-400 text-sm">
+                    Opony Gulcz • Opony Wielkopolskie • Hurt opon • Felgi samochodowe
+                </p>
+            </div>
+
+        </div>
+
+        <div class="border-t border-steel-700 pt-6 text-center text-steel-500 text-sm">
+            © 2026 Auto Lider Białoskórski
+        </div>
+
+    </div>
+</footer>
+
+<!-- STICKY -->
+<a href="tel:+48123456789" class="sticky-call bg-race-red text-white p-5 rounded-full">
+    <i class="fas fa-phone text-2xl"></i>
+</a>
+
+</body>
+</html>
